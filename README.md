@@ -7,11 +7,12 @@ networks and API security, with results I can reproduce and limits I state up fr
 
 | Project | What it does | Headline result |
 |---|---|---|
-| [**SentinelPay**](https://github.com/BahalShaurya/SentinelPay) | Scores payment transfers with XGBoost plus rules and decides approve / review / block. SHAP explanations, FastAPI service, analyst dashboard, hash-chained audit log | Stops 57% of fraud cases and 91% of fraud value at 4.6 reviews per 1,000 transactions (held-out PaySim days) |
+| [**SentinelPay**](https://github.com/BahalShaurya/SentinelPay) · [live API](https://sentinelpay-api-yjr8.onrender.com/docs) | Scores payment transfers with XGBoost plus rules and decides approve / review / block. SHAP explanations, FastAPI service, analyst dashboard, hash-chained audit log | Stops 57% of fraud cases and 91% of fraud value at 4.6 reviews per 1,000 transactions (held-out PaySim days) |
 | [**RingGuard**](https://github.com/BahalShaurya/RingGuard) | Finds money-mule rings in UPI-style payment graphs and gives analysts a case queue, "why flagged" view and maker-checker STR drafts | Test PR-AUC 0.935 vs 0.794 for logistic regression; all 16 held-out rings at least partly recovered |
 | [**FinShield**](https://github.com/BahalShaurya/FinShield) | Defensive lab on OWASP crAPI: attack-surface map, tested findings, Wazuh detections, gateway hardening, risk register and compliance mapping | 8 findings with evidence, 8 detection rules firing, before/after re-test of the fixes |
 
 All three run on synthetic or training data only; each README has a Limitations section.
+The SentinelPay API runs on a free instance that sleeps when idle, so the first request can take about a minute.
 
 ### Other work
 
